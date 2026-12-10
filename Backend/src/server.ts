@@ -7,11 +7,23 @@ import express from "express";
 const app = express()
 const PORT = process.env.PORT || 3000;
 
+// requests get---
 // helth check
 
 app.get("/health", (_req, res) => {
     res.json({ ok: true });
 });
+
+
+
+
+
+
+
+
+
+
+
 
 //listen
 
